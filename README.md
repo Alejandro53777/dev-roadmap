@@ -19,7 +19,7 @@ Este repositorio es mi bitácora de viaje como developer — honesta, en progres
 
 ---
 
-## ✅ Dominado
+## ✅ Casi Dominado
 
 - [x] HTML5 semántico y accesible
 - [x] CSS3 — Flexbox, Grid, animaciones
